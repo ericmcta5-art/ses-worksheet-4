@@ -30,7 +30,7 @@ void COMPortInit( void );
 /*
  * Send a character to the COM port.
  */
-extern int outbyte(int c);
+extern int __io_putchar(int c);
 
 /*
  * Receive a character from the COM port.
