@@ -20,7 +20,7 @@
 #define COM_PORT_H_
 
 /* Baud rate used by the comtest tasks. */
-#define mainCOM_PORT_BAUD_RATE				( 115200 )
+#define mainCOM_PORT_BAUD_RATE ( 9600 )
 
 /*
  * Initialise the COM port (USART2) was 3 on Rev a 2 on rev b 
